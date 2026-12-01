@@ -1,0 +1,72 @@
+<header>
+    <h2>CV Maker</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#editor">Create CV</a>
+        <a href="#preview">Preview</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Create Your Professional CV</h1>
+        <p>Build your professional resume easily and quickly.</p>
+    </section>
+
+    <section id="editor" class="editor">
+        <h2>Personal Information</h2>
+
+        <label>Full Name</label>
+        <input type="text" id="fullName" class="cv-input"
+            placeholder="Enter your full name">
+
+        <label>Professional Title</label>
+        <input type="text" id="jobTitle" class="cv-input"
+            placeholder="Example: Web Developer">
+
+        <label>Email</label>
+        <input type="email" id="email" class="cv-input"
+            placeholder="Enter your email">
+
+        <label>Phone Number</label>
+        <input type="text" id="phone" class="cv-input"
+            placeholder="Enter your phone">
+
+        <label>Address</label>
+        <input type="text" id="address" class="cv-input"
+            placeholder="Enter your address">
+
+        <label>Professional Summary</label>
+        <textarea id="summary" class="cv-input"
+            placeholder="Write about yourself"></textarea>
+
+        <button onclick="saveCV()">Save CV</button>
+        <button onclick="downloadCV()">Download / Print CV</button>
+    </section>
+
+    <section id="preview" class="preview">
+        <h2>Live CV Preview</h2>
+
+        <div class="cv-paper">
+            <h1 id="previewName">Your Name</h1>
+            <h3 id="previewJob">Your Professional Title</h3>
+
+            <hr>
+
+            <p>Email: <span id="previewEmail">Your Email</span></p>
+            <p>Phone: <span id="previewPhone">Your Phone</span></p>
+            <p>Address: <span id="previewAddress">Your Address</span></p>
+
+            <h3>Professional Summary</h3>
+            <p id="previewSummary">Your professional summary</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 CV Maker | Student Practical Project</p>
+</footer>
+
+<script src="script.js"></script>
